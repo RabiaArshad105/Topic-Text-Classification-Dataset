@@ -1,0 +1,8 @@
+nltk
+spacy
+scikit-learn
+pandas
+matplotlib
+joblib
+streamlit
+python-docx
